@@ -28,11 +28,12 @@ Veri seti `Mall_Customers.csv` dosyasından okunmuş, ilgili öznitelikler (Annu
 Optimum küme sayısını belirlemek için WCSS (Within-Cluster Sum of Square) değerleri hesaplanmıştır. Grafikteki kırılma noktasına göre en uygun küme sayısının **K=5** olduğu tespit edilmiştir.
 
 ![Dirsek Yöntemi Grafiği](images/elbow_method.png)
-_(Not: Bu resmi reponuza 'images' klasörüne yükleyip buraya linkleyebilirsiniz)_
 
 ### 3. K-Means Kümeleme Algoritması
 
 Belirlenen 5 küme için K-Means algoritması çalıştırılmış ve her müşteri bir segmente atanmıştır.
+
+![Kümeleme Sonuçları](images/clusters.png)
 
 ## 📈 Sonuçlar ve Müşteri Profilleri
 
@@ -43,9 +44,6 @@ Analiz sonucunda müşteriler 5 ana gruba ayrılmıştır:
 3.  **Hedef Kitle (VIP):** Yıllık geliri yüksek ve harcama skoru yüksektir. AVM'nin en değerli grubudur.
 4.  **Savurganlar:** Yıllık geliri düşük olmasına rağmen harcama skoru yüksektir.
 5.  **Ekonomik Grup:** Yıllık geliri düşük ve harcama skoru düşüktür.
-
-![Kümeleme Sonuçları](images/clusters.png)
-_(Not: Renkli scatter plot grafiğini buraya ekleyebilirsiniz)_
 
 ## 🚀 Kurulum ve Çalıştırma
 
@@ -67,4 +65,6 @@ Projenin detaylı teknik raporuna [buradan](ML_EnesDolgun_Rapor.pdf) ulaşabilir
 
 ---
 
-**Geliştirici:** Enes Dolgun
+### 👨‍💻 Geliştirici
+
+- **Enes Dolgun** - [LinkedIn Hesabım](https://www.linkedin.com/in/enesdolgun10/)
